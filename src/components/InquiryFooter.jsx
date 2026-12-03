@@ -319,9 +319,8 @@ export default function InquiryFooter({
               className="md:col-start-1 md:row-start-1"
             >
               <p className="font-body text-[10px] tracking-[0.4em] uppercase text-muted-foreground mb-4">
-                Inquire · Brand Activations,
-                End-of-Year Events & Late
-                2026/2027
+                Inquire · Brand Activations & 2027
+                Bookings
               </p>
 
               <h2 className="font-heading text-4xl md:text-5xl lg:text-6xl font-light mb-8 leading-tight italic tracking-tight">
