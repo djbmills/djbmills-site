@@ -101,7 +101,7 @@ export default function CorporateEventMusic() {
     <div className="w-full min-h-screen bg-background overflow-x-hidden">
       <SEOHeading
         title="Corporate Event Music in New York City | B.MILLS"
-        description="B.MILLS is a New York City corporate event DJ and music director for company parties, galas, product launches, and brand events. Music directed to each client's brand, with transparent pricing, full production coordination, and a response within 24 hours."
+        description="B.MILLS is a New York City corporate event DJ and music director for company parties, galas, product launches, and brand events. Music directed to each client's brand, with full production coordination and a response within 24 hours."
         keywords="corporate event music NYC, corporate event music New York City, corporate event DJ NYC, music director corporate events, company party music New York, gala music direction NYC, product launch music NYC, B.MILLS"
         url="https://djbmills.com/corporate-event-music"
         schema={plannerSchema}
@@ -208,20 +208,19 @@ export default function CorporateEventMusic() {
 
       <PlannerSection
         number="03"
-        label="Pricing"
-        title="What Corporate Event Music Costs in New York"
+        label="Launches"
+        title="Product Launches and Brand Activations"
       >
         <p>
-          Honest ranges first. Across New York, established corporate event DJs
-          charge between $1,500 and $5,000 per event, and premium music
-          direction runs $5,000 and above; the low averages quoted by
-          marketplaces describe commodity bookings, not this market. B.MILLS
-          prices corporate sets at $1,000 an hour, and most company events run
-          four to five hours. What moves a quote: the number of hours, whether
-          the venue supplies sound or a full production is brought in, load in
-          complexity, and an afterparty extension after the main event. Every
-          quote is itemized before the agreement, and the date is locked with a
-          signed agreement and a 50 percent reservation fee.
+          A product launch asks a specific question: who can make a room sound
+          like a brand on the night it introduces itself? For launches and
+          activations, the music is part of the staging. B.MILLS has provided
+          music direction for brand debuts and experiential events including
+          the United States launch of Sammontana Gelati All'Italiana at Eataly
+          Rooftop and the 1800 Tequila artist bottle launch at Pioneer Works
+          in Brooklyn, building sets that match the brand's heritage and the
+          audience in the room, and shift register as the evening moves from
+          presentation to celebration.
         </p>
       </PlannerSection>
 
@@ -251,24 +250,6 @@ export default function CorporateEventMusic() {
 
       <PlannerSection
         number="04"
-        label="Launches"
-        title="Product Launches and Brand Activations"
-      >
-        <p>
-          A product launch asks a specific question: who can make a room sound
-          like a brand on the night it introduces itself? For launches and
-          activations, the music is part of the staging. B.MILLS has provided
-          music direction for brand debuts and experiential events including
-          the United States launch of Sammontana Gelati All'Italiana at Eataly
-          Rooftop and the 1800 Tequila artist bottle launch at Pioneer Works
-          in Brooklyn, building sets that match the brand's heritage and the
-          audience in the room, and shift register as the evening moves from
-          presentation to celebration.
-        </p>
-      </PlannerSection>
-
-      <PlannerSection
-        number="05"
         label="Venues"
         title="What Your Venue Will Ask For"
       >
@@ -285,7 +266,7 @@ export default function CorporateEventMusic() {
       </PlannerSection>
 
       <PlannerSection
-        number="06"
+        number="05"
         label="Booking"
         title="How Booking Works"
       >
