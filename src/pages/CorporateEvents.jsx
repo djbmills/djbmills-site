@@ -812,6 +812,14 @@ export default function CorporateEvents() {
           >
             Check Availability
           </a>
+          <div className="mt-10">
+            <a
+              href="/corporate-event-music"
+              className="font-body text-[11px] tracking-[0.25em] uppercase text-muted-foreground border-b border-muted-foreground/40 hover:border-foreground hover:text-foreground transition-colors pb-1"
+            >
+              Corporate Event Music in New York City
+            </a>
+          </div>
         </motion.div>
       </section>
 

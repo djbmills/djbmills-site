@@ -1,7 +1,5 @@
-// HIDDEN DRAFT (Dec 2, 2026): route is live for Brian's review only.
-// No inbound links, no sitemap entry, and a noindex tag keep it undiscoverable
-// until he approves launch.
-import { useEffect } from 'react';
+// Launched Dec 2, 2026 at Brian's approval: linked from the corporate
+// events page and listed in the sitemap. Kept out of the main menu by design.
 import { motion } from 'framer-motion';
 import SEOHeading from '../components/SEOHeading';
 import InquiryFooter from '../components/InquiryFooter';
@@ -89,19 +87,6 @@ const rooms = [
 ];
 
 export default function CorporateEventMusic() {
-  useEffect(() => {
-    let el = document.querySelector('meta[name="robots"]');
-    if (!el) {
-      el = document.createElement('meta');
-      el.setAttribute('name', 'robots');
-      document.head.appendChild(el);
-    }
-    el.setAttribute('content', 'noindex, nofollow');
-    return () => {
-      el.remove();
-    };
-  }, []);
-
   return (
     <div className="w-full min-h-screen bg-background overflow-x-hidden">
       <SEOHeading
