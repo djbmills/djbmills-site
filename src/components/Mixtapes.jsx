@@ -7,7 +7,7 @@ const mixtapes = [
   {
     title: '1990 Something',
     genre: '90s Dance · Nostalgia',
-    description: 'Upbeat 90s dance classics with steady energy.',
+    description: 'Nineties dance classics, sequenced tight. Pure nostalgia, no skips.',
     image: '/images/bmills-1990-something-90s-dance-mixtape-optimized.webp',
     altText: 'B.MILLS — 90s dance and nostalgia music direction for corporate celebrations, media galas, and exclusive client parties',
     audioUrl: 'https://mcdn.podbean.com/mf/web/ktk4bhd9guaah73t/Can_t_Stop_The_90_s_short_9smfg.mp3'
@@ -15,7 +15,7 @@ const mixtapes = [
   {
     title: 'All For The Love',
     genre: 'R&B',
-    description: 'Sophisticated rhythm and blues mixed with deep cuts.',
+    description: 'Sophisticated rhythm and blues with the deep cuts left in. A slow burn from start to finish.',
     image: '/images/all-for-the-love-optimized.webp',
     altText: 'B.MILLS — Sophisticated rhythm and blues sound design for luxury private rooms and upscale client gatherings in Manhattan',
     audioUrl: 'https://mcdn.podbean.com/mf/web/2ix9nrz5dvqn4pjy/All_For_The_Love770bt.mp3'
@@ -23,7 +23,7 @@ const mixtapes = [
   {
     title: 'The Afterparty',
     genre: 'House / Dance',
-    description: 'A late night groove built for dance floors.',
+    description: 'House and dance records for the small hours. It does not let up.',
     image: '/images/afterparty-optimized.webp',
     altText: 'B.MILLS — Deep house and dance music curation for premium fashion brand afterparties and high-end experiential footprints',
     audioUrl: 'https://mcdn.podbean.com/mf/web/hh8xury4eea68v3a/theAfterparty.mp3'
@@ -31,7 +31,7 @@ const mixtapes = [
   {
     title: 'Throwback Vibes',
     genre: 'Classic Hip Hop · R&B',
-    description: '90s and 2000s classics. Gold era curation.',
+    description: "90's and 2000's hip hop / rhythm and blues. The gold era, dug out of the crates.",
     image: '/images/throwback-vibes-optimized.webp',
     altText: 'B.MILLS — Classic hip hop and R&B music direction for cultural brand moments, media networking events, and premium private rooms',
     audioUrl: 'https://mcdn.podbean.com/mf/web/piu3pek59sg2h5nj/Throwbacks_Vibes8ip11.mp3'
@@ -41,7 +41,7 @@ const mixtapes = [
   {
     title: 'Summertime Smooth 1',
     genre: 'Classic Hip Hop · R&B',
-    description: 'Laidback flow for open road drives.',
+    description: 'Laidback hip hop and rhythm and blues for a summer afternoon. Windows down music.',
     image: '/images/bmills-summertime-smooth-1-hip-hop-mixtape-optimized.webp',
     altText: 'B.MILLS — Classic hip hop and R&B music direction for luxury poolside lounges and high-end summer brand activations in NYC',
     audioUrl: 'https://mcdn.podbean.com/mf/web/3krcbtqx9iskmwrh/Summertime_Smooth99djd.mp3'
@@ -49,7 +49,7 @@ const mixtapes = [
   {
     title: 'Summertime Smooth 2',
     genre: 'Poolside House',
-    description: 'Uplifting deep house curated for open air afternoons.',
+    description: 'Uplifting house for open air days. Warm, bright, easy.',
     image: '/images/bmills-summertime-smooth-2-poolside-house-mixtape-optimized.webp',
     altText: 'B.MILLS — Deep house sound formatting for premium seasonal brand moments, rooftop galas, and outdoor corporate footprints',
     audioUrl: 'https://mcdn.podbean.com/mf/web/nzfnp7r4wjj97ndi/Summertime_Smooth_House_Edition_b5mmi.mp3'
@@ -57,7 +57,7 @@ const mixtapes = [
   {
     title: 'Summertime Smooth 3',
     genre: 'Poolside House',
-    description: 'Designed for lounge chair listening and cocktail hours.',
+    description: 'Poolside house at an easy pace. Golden hour music.',
     image: '/images/summertime-smooth-optimized.webp',
     altText: 'B.MILLS — Open-air poolside house sound formatting for premium seasonal brand activations and outdoor corporate event footprints',
     audioUrl: 'https://mcdn.podbean.com/mf/web/yeipune68mtsf6w2/Summertime_Smooth_36zr5x.mp3'
@@ -65,7 +65,7 @@ const mixtapes = [
   {
     title: 'Summertime Smooth 4',
     genre: 'Poolside House',
-    description: 'Modern beach club sounds and warm dance rhythms.',
+    description: 'Modern beach club house. Warm rhythms, late afternoon into night.',
     image: '/images/bmills-summertime-smooth-4-poolside-house-mixtape-optimized.webp',
     altText: 'B.MILLS — Luxury resort and beach club house music curation for high-fashion summer events and private luxury estates',
     audioUrl: 'https://mcdn.podbean.com/mf/web/gkr5zdjqejhajfzj/dj-bmills-Summertime-Smooth-4.mp3'
