@@ -74,13 +74,18 @@ function PlannerSection({ number, label, title, children }) {
 }
 
 const rooms = [
-  'Boom at The Standard, High Line',
-  'Lincoln Center',
   'The Plaza Hotel',
+  'Rainbow Room',
+  'Lincoln Center',
+  'Boom at The Standard, High Line',
+  'The Glasshouse',
   "Guastavino's",
   'Gotham Hall',
+  'Manhatta',
+  'Tribeca Rooftop',
+  'The Refinery at Domino',
+  "L'Avenue",
   'Eataly Rooftop',
-  'Pioneer Works, Brooklyn',
 ];
 
 export default function CorporateEventMusic() {
