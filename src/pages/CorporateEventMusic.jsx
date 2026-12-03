@@ -6,8 +6,8 @@ import { motion } from 'framer-motion';
 import SEOHeading from '../components/SEOHeading';
 import InquiryFooter from '../components/InquiryFooter';
 
-const HERO_IMG = '/images/dj-bmills-boom-standard-hotel-nyc-full-hero.jpg';
-const HERO_IMG_MOBILE = '/images/dj-bmills-boom-standard-hotel-nyc-mobile.jpg';
+const HERO_IMG = '/images/nyc-hall-des-lumieres-grand-opening-dj-booth-bmills.jpg';
+const HERO_IMG_MOBILE = '/images/nyc-hall-des-lumieres-grand-opening-dj-booth-bmills.jpg';
 
 const plannerSchema = {
   '@context': 'https://schema.org',
@@ -151,17 +151,17 @@ export default function CorporateEventMusic() {
           >
             <img
               src={HERO_IMG}
-              alt="B.MILLS providing music direction for a brand event at Boom at The Standard, High Line"
-              className="hidden md:block w-full h-full object-cover object-[center_65%]"
+              alt="B.MILLS DJing from the balcony booth at Hall des Lumières in New York City, overlooking the hall"
+              className="hidden md:block w-full h-full object-cover object-center"
             />
             <img
               src={HERO_IMG_MOBILE}
-              alt="B.MILLS providing music direction for a brand event at Boom at The Standard, High Line"
+              alt="B.MILLS DJing from the balcony booth at Hall des Lumières in New York City, overlooking the hall"
               className="md:hidden w-full h-full object-cover object-center"
             />
             <div className="absolute inset-0 bg-[linear-gradient(0deg,rgba(0,0,0,.26)_0%,rgba(0,0,0,.035)_24%,rgba(0,0,0,0)_64%)]" />
             <p className="absolute left-5 bottom-5 md:left-8 md:bottom-7 font-body text-[9px] md:text-[10px] tracking-[0.28em] uppercase text-white/65">
-              Boom at The Standard, High Line
+              Hall des Lumières, New York
             </p>
           </motion.div>
         </div>
