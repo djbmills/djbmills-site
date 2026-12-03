@@ -167,7 +167,7 @@ export default function Services() {
         `}</style>
       </section>
 
-      <BookNowCTA />
+      <BookNowCTA placement="services_marquee" variant="dark" />
 
       {/* Services List */}
       <section className="w-full py-20 md:py-28 px-6 md:px-12 bg-background">

@@ -112,7 +112,7 @@ export default function CorporateEvents() {
         `}</style>
       </section>
 
-      <BookNowCTA />
+      <BookNowCTA placement="corporate_marquee" variant="framed" />
 
       {/* Section 01: The Philosophy */}
       <section className="w-full py-20 md:py-32 px-6 md:px-12 border-b border-border bg-background">
@@ -727,15 +727,6 @@ export default function CorporateEvents() {
               />
             </div>
 
-            <div className="grid md:grid-cols-2 gap-4 mt-14">
-              <img
-                src="/images/corporate/sab-ball/school-of-american-ballet-ball-dj-booth-lincoln-center-dj-bmills.jpg"
-                alt="The view from the DJ booth over the School of American Ballet Ball at Lincoln Center"
-                className="w-full h-full object-cover aspect-[2/3]"
-                loading="lazy"
-              />
-            </div>
-
             <div className="mt-14 pt-10 border-t border-border">
               <img
                 src="/images/corporate/sab-ball/david-h-koch-theater-lincoln-center-school-of-american-ballet-ball-arrivals-dj-bmills.jpg"
@@ -890,6 +881,50 @@ export default function CorporateEvents() {
               </div>
             </div>
           </motion.div>
+        </div>
+      </section>
+
+      {/* Client Words */}
+      <section className="w-full py-16 md:py-24 px-6 md:px-12 bg-background border-b border-border">
+        <div className="max-w-6xl mx-auto">
+          <p className="font-body text-xs tracking-[0.3em] uppercase text-muted-foreground text-center mb-12">
+            In Their Words
+          </p>
+
+          <div className="grid md:grid-cols-3 gap-6">
+            {[
+              {
+                quote:
+                  "B.MILLS DJ'd our Columbia Business School Fall 2026 Masquerade Gala at Gotham Hall, and he was truly incredible. He reads a room, knows when to build energy. Every transition felt intentional. People were still talking about the music days later. We'd work with him again in a heartbeat.",
+                name: 'Addie',
+                org: 'Columbia Business School',
+              },
+              {
+                quote:
+                  'We had such a great experience! Brian was fantastic from start to finish and really understood the energy we wanted for our event.',
+                name: 'Caitlin',
+                org: 'Phillip Jeffries',
+              },
+              {
+                quote:
+                  "Everyone had a blast and you're a pleasure to work with! I'm sure we'll be in touch in the new year to book you again.",
+                name: 'Kate',
+                org: 'NBCUniversal',
+              },
+            ].map((t) => (
+              <figure
+                key={t.name}
+                className="border border-border p-8 flex flex-col"
+              >
+                <blockquote className="font-heading text-lg font-light leading-relaxed text-foreground">
+                  "{t.quote}"
+                </blockquote>
+                <figcaption className="font-body text-xs tracking-[0.25em] uppercase text-muted-foreground mt-6">
+                  {t.name} · {t.org}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
         </div>
       </section>
 

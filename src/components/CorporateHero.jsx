@@ -47,7 +47,7 @@ export default function CorporateHero() {
               transition={{ duration: 0.7, delay: 0.3 }}
               className="font-body text-sm md:text-[15px] lg:text-base leading-relaxed uppercase tracking-[0.12em] text-foreground/50 md:text-muted-foreground md:text-right"
             >
-              Event Sound Director
+              DJ &amp; Music Director
             </motion.p>
 
             <motion.div

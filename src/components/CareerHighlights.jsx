@@ -11,6 +11,11 @@ const columns = [
         context: 'Direct support DJ set opening and closing the room around Mark Ronson’s performance at Rainbow Room in New York City.',
       },
       {
+        name: 'Just Blaze',
+        role: 'Opening Set',
+        context: 'Opening DJ set for Just Blaze by B.MILLS.',
+      },
+      {
         name: 'Coco & Breezy',
         role: 'Opening Set',
         context: 'Opening DJ set for Coco & Breezy by B.MILLS.',
@@ -158,7 +163,8 @@ const columns = [
       },
       {
         name: 'Wieden+Kennedy',
-        role: "Founder's Day x2",
+        role: "Founder's Day",
+        roleSuffix: ' x2',
         context:
           'Annual Founders Day celebration music direction and venue performance for Wieden+Kennedy at The Standard Boom Boom Room and The Glasshouse NYC.',
       },
@@ -283,6 +289,9 @@ export default function CareerHighlights() {
 
                     <span className="text-foreground/40">
                       {item.role}
+                      {item.roleSuffix && (
+                        <span className="normal-case">{item.roleSuffix}</span>
+                      )}
                     </span>
                   </div>
                 ))}

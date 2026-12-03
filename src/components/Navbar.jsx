@@ -23,7 +23,7 @@ export default function Navbar() {
   const isAfterpartiesPage = location.pathname === '/afterparties';
 
   const inquiryLink = {
-    label: 'Secure Your Date',
+    label: 'Book Now',
     href: '/availability',
     sectionId: null
   };
@@ -101,7 +101,7 @@ export default function Navbar() {
     if (placement) {
       try {
         if (typeof window !== 'undefined' && typeof window.gtag === 'function') {
-          window.gtag('event', 'secure_your_date_click', {
+          window.gtag('event', 'book_now_click', {
             placement,
           });
         }
@@ -250,7 +250,7 @@ export default function Navbar() {
               }
               className="font-body text-[10px] tracking-[0.25em] uppercase text-foreground border border-foreground/30 px-4 py-2 hover:border-foreground transition-all duration-300"
             >
-              Book
+              Book Now
             </a>
 
             <button

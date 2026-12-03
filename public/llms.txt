@@ -1,6 +1,6 @@
 # B.MILLS
 
-B.MILLS is the professional website of Brian Mills, a New York City DJ and event sound director specializing in music direction, tailored sound curation, luxury brand activations, corporate events, private client events, and afterparties.
+B.MILLS is the professional website of Brian Mills, a New York City DJ and music director specializing in music direction, tailored sound curation, luxury brand activations, corporate events, private client events, and afterparties.
 
 ## Primary Pages
 
@@ -10,6 +10,8 @@ B.MILLS is the professional website of Brian Mills, a New York City DJ and event
 - [Corporate Events in New Jersey](https://djbmills.com/corporate-events-nj)
 - [Afterparties](https://djbmills.com/afterparties)
 - [Availability](https://djbmills.com/availability)
+
+- [Services](https://djbmills.com/services)
 
 ## Services
 

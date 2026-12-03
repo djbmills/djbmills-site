@@ -210,7 +210,7 @@ export default function Home() {
       {/* ── SECTION 01 ── */}
       <PastClients />
 
-      <BookNowCTA />
+      <BookNowCTA placement="home_marquee" variant="lift" />
 
       {/* ── SECTION 02 ── */}
       <Approach />

@@ -29,8 +29,7 @@ export default function Hero() {
   return (
     <>
       <h1 className="sr-only">
-        New York City Event DJ and Music Direction for Corporate Events, Brand
-        Activations, and Afterparties
+        NYC DJ &amp; Music Direction for Brand and Corporate Events
       </h1>
 
       {/* ── MOBILE LAYOUT ── */}
@@ -167,7 +166,7 @@ export default function Hero() {
           >
             New York City event DJ
             <br />
-            for corporate, brand activations, and afterparties.
+            for brand activations, corporate events, and afterparties.
           </motion.p>
         </div>
 

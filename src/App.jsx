@@ -18,6 +18,7 @@ const BrandActivations = lazy(() => import("./pages/BrandActivations"));
 const Afterparties = lazy(() => import("./pages/Afterparties"));
 const Availability = lazy(() => import("./pages/Availability"));
 const Services = lazy(() => import("./pages/Services"));
+const CorporateEventMusic = lazy(() => import("./pages/CorporateEventMusic"));
 
 // Helper to ensure the page starts at the top on route changes
 function ScrollToTop() {
@@ -88,6 +89,11 @@ export default function App() {
             <Route
               path="/services"
               element={<Services />}
+            />
+
+            <Route
+              path="/corporate-event-music"
+              element={<CorporateEventMusic />}
             />
 
             <Route path="*" element={<PageNotFound />} />
