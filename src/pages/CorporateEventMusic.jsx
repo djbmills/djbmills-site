@@ -232,7 +232,7 @@ export default function CorporateEventMusic() {
       </PlannerSection>
 
       {/* Inquiry Band */}
-      <section className="w-full py-16 md:py-20 px-6 border-b border-border bg-background">
+      <section className="w-full py-16 md:py-20 px-6 border-b border-border bg-[#0d0d0d]">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -240,15 +240,15 @@ export default function CorporateEventMusic() {
           transition={{ duration: 0.9, ease: [0.25, 0.1, 0.25, 1] }}
           className="max-w-6xl mx-auto text-center"
         >
-          <p className="font-body text-xs tracking-[0.3em] uppercase text-muted-foreground mb-6">
+          <p className="font-body text-xs tracking-[0.3em] uppercase text-white/50 mb-6">
             Planning a corporate event in New York
           </p>
-          <p className="font-heading text-2xl md:text-3xl font-light text-foreground leading-relaxed mb-8">
+          <p className="font-heading text-2xl md:text-3xl font-light text-white leading-relaxed mb-8">
             Send the date, the venue, and the shape of the event.
           </p>
           <a
             href="#inquiry"
-            className="font-body text-[11px] tracking-[0.25em] uppercase text-foreground border-b border-foreground/30 hover:border-foreground transition-colors pb-1"
+            className="font-body text-[11px] tracking-[0.25em] uppercase text-white border-b border-white/30 hover:border-white transition-colors pb-1"
           >
             Check Availability
           </a>
