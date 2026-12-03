@@ -126,7 +126,7 @@ export default function CorporateEventMusic() {
               transition={{ duration: 0.9, delay: 0.5 }}
               className="font-heading text-5xl md:text-7xl font-light text-foreground leading-tight"
             >
-              Corporate Event Music in New York City
+              Corporate Event Music in NYC
             </motion.h1>
           </div>
 
@@ -136,11 +136,11 @@ export default function CorporateEventMusic() {
             transition={{ duration: 0.8, delay: 0.9 }}
             className="font-body text-base text-muted-foreground leading-relaxed max-w-3xl mt-10"
           >
-            B.MILLS provides corporate event music in New York City: curated DJ
-            sets and music direction for company parties, galas, product
-            launches, and brand events. Planners book a named artist, not a
-            roster, and the music is built around each client's brand and the
-            arc of the night, from guest arrivals through the final song.
+            B.MILLS is a DJ and music director for company parties, galas,
+            product launches, and brand events across New York City. Planners
+            book a named artist, not a roster, and the music is built around
+            each client's brand and the arc of the night, from guest arrivals
+            through the final song.
           </motion.p>
 
           <motion.div
@@ -173,7 +173,7 @@ export default function CorporateEventMusic() {
         title="How a Corporate Night Runs"
       >
         <p>
-          A corporate event is four events in one room. Arrivals need energy
+          A corporate event is <em>really</em> four events in one room. Arrivals need energy
           that says the night has started without competing with the first
           conversations. Networking and cocktails need music present enough to
           lift the room and low enough to talk over. Dinner and the program
@@ -198,7 +198,7 @@ export default function CorporateEventMusic() {
           would never play in its rooms. From there he builds a sonic palette
           for the night, the genres, eras, and textures that fit, and the arc
           that carries them. On the night, that palette is played live and read
-          against the room, which is where fifteen years of music knowledge
+          against the room, which is where more than fifteen years of professional experience
           earns its keep: the right record is the one that fits the brand and
           the moment at the same time. This is the difference between a DJ who
           takes requests and a music director who arrives with a point of view
@@ -217,10 +217,12 @@ export default function CorporateEventMusic() {
           activations, the music is part of the staging. B.MILLS has provided
           music direction for brand debuts and experiential events including
           the United States launch of Sammontana Gelati All'Italiana at Eataly
-          Rooftop and the 1800 Tequila artist bottle launch at Pioneer Works
-          in Brooklyn, building sets that match the brand's heritage and the
-          audience in the room, and shift register as the evening moves from
-          presentation to celebration.
+          Rooftop, the 1800 Tequila artist bottle launch at Pioneer Works in
+          Brooklyn, and the launch of Jack Daniel's Tennessee Honey, building
+          sets that match the brand's heritage and the audience in the room,
+          and shift register as the evening moves from presentation to
+          celebration. The same work extends to IPO celebrations, where the
+          companies stay unnamed.
         </p>
       </PlannerSection>
 
