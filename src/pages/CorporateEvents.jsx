@@ -298,7 +298,7 @@ export default function CorporateEvents() {
             The music is not an afterthought here.
           </p>
           <p className="font-body text-sm text-white/50 leading-relaxed mt-5 mb-8">
-            End of year parties and brand events in New York City. December is nearly spoken for.
+            Brand events and celebrations. 2027 bookings are now open.
           </p>
           <a
             href="#inquiry"
