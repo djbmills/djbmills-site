@@ -56,7 +56,7 @@ const selectedEvents = [
 ];
 
 const trustedFor = [
-  "Luxury brand activations & private client rooms",
+  "Brand activations & private client rooms",
   "Tech, finance, and cultural gallery spaces",
   "High profile afterparties & regional functions",
 ];
@@ -625,7 +625,7 @@ export default function CorporateNJ() {
         body="Share the room, the audience, and the intention. We’ll shape the sound around the energy of the night."
         footerText={
           <>
-            Serving luxury corporate events, brand activations, and private clients
+            Serving corporate events, brand activations, and private clients
             across{' '}
             <a
               href="/corporate-events"

@@ -622,12 +622,12 @@ export default function BrandActivations() {
         footerText={
           <>
             <span className="hidden md:inline">
-              Fully COI insured and available for luxury brand activations, seasonal collections,
+              Fully COI insured and available for brand activations, seasonal collections,
               <br />
               and brand productions across NYC, the Hamptons, and worldwide.
             </span>
             <span className="md:hidden">
-              Fully COI insured and available for luxury brand activations,
+              Fully COI insured and available for brand activations,
               <br />
               corporate galas, and executive functions
               <br />
