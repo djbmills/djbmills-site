@@ -51,7 +51,7 @@ const SpotifyIcon = ({ className }) => (
 export default function InquiryFooter({
   headline = "Let's shape\nthe night.",
   body = "Share the room, the audience, and the intention. We’ll shape the sound around the energy of the night.",
-  footerText = "Serving luxury corporate events, brand activations, and private clients across New York City, the Hamptons, Westchester, New Jersey, South Florida, and Connecticut. Available for travel worldwide."
+  footerText = "Serving corporate events, brand activations, and private clients across New York City, the Hamptons, Westchester, New Jersey, South Florida, and Connecticut. Available for travel worldwide."
 }) {
   const [formData, setFormData] = useState({
     name: '',

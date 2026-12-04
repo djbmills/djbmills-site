@@ -66,7 +66,7 @@ const AFTERPARTY_MEDIA = [
     type: "video",
     src: "/videos/nyc-vip-afterparty-dj-plaza-hotel-bmills.mp4",
     location: "The Plaza Hotel • New York City",
-    title: "Ultra Luxury VIP Celebration",
+    title: "VIP Celebration",
     description: "Exclusive late night sound programming inside one of NYC's most legendary landmarks.",
     alt: "VIP high energy afterparty dance floor at The Plaza Hotel NYC with DJ B.MILLS",
   },
@@ -295,7 +295,7 @@ export default function Afterparties() {
       <InquiryFooter
         footerText={
           <>
-            Serving luxury corporate events,{' '}
+            Serving corporate events,{' '}
             <a
               href="/brand-activations"
               className="border-b border-transparent hover:border-current focus-visible:border-current transition-colors duration-300"

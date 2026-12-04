@@ -294,7 +294,7 @@ export default function CorporateEventMusic() {
       <InquiryFooter
         footerText={
           <>
-            Serving luxury corporate events,{' '}
+            Serving corporate events,{' '}
             <a
               href="/brand-activations"
               className="border-b border-transparent hover:border-current focus-visible:border-current transition-colors duration-300"
