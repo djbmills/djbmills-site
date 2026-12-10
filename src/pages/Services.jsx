@@ -35,6 +35,13 @@ const servicesSchema = {
         '@type': 'Offer',
         itemOffered: {
           '@type': 'Service',
+          name: 'Live DJ Sets'
+        }
+      },
+      {
+        '@type': 'Offer',
+        itemOffered: {
+          '@type': 'Service',
           name: 'Music Direction for Brand Events'
         }
       },
@@ -59,16 +66,21 @@ const servicesSchema = {
 const services = [
   {
     number: '01',
+    title: 'Live DJ Sets',
+    body: 'Live sets for corporate events, galas, end of year parties, and private celebrations. Every set is read in the room and shaped around the timeline, steady while guests talk and full when the floor opens.'
+  },
+  {
+    number: '02',
     title: 'Music Direction for Brand Events',
     body: 'Music built around the brand and the room, never a standard playlist. Activations, launches, fashion shows, and pop ups, planned with the run of show so the sound carries the same idea as everything else in the room.'
   },
   {
-    number: '02',
+    number: '03',
     title: 'In-Store Sets',
     body: 'Live DJ sets for in-store brand events, from launches and openings to campaign moments. The music matches the collection and the crowd in the room, at a volume that lets people shop and talk. Sound can be brought in on a slim setup that blends into the room and holds the level at ambiance, so a store with no system of its own is covered.'
   },
   {
-    number: '03',
+    number: '04',
     title: 'Recorded Mixes',
     body: 'Mixes recorded to a brief for spaces that need the sound without a DJ in the room. Stores, gyms, and lobbies, built around a campaign, a season, or a time of day.'
   }
@@ -88,7 +100,7 @@ export default function Services() {
       <PageHero
         label="Services"
         headline="Ways to Work Together."
-        subheadline="Music direction for brand events, live sets for in-store events, and mixes recorded to brief."
+        subheadline="Live sets for events, music direction for brand events, in-store sets, and mixes recorded to brief."
       />
 
       {/* Section: Professional Brand Marquee */}
