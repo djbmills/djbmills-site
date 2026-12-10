@@ -58,6 +58,13 @@ const servicesSchema = {
           '@type': 'Service',
           name: 'Recorded Mixes'
         }
+      },
+      {
+        '@type': 'Offer',
+        itemOffered: {
+          '@type': 'Service',
+          name: 'Playlist Curation'
+        }
       }
     ]
   }
@@ -83,6 +90,11 @@ const services = [
     number: '04',
     title: 'Recorded Mixes',
     body: 'Mixes recorded to a brief for spaces that need the sound without a DJ in the room. Stores, gyms, and lobbies, built around a campaign, a season, or a time of day.'
+  },
+  {
+    number: '05',
+    title: 'Playlist Curation',
+    body: 'Running playlists built to a brief for brand spaces and channels. Programmed around the collection, the campaign, and the time of day, then refreshed as the season turns, so the sound stays current long after the first play.'
   }
 ];
 
