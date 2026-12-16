@@ -23,7 +23,7 @@ const trustedFor = [
 
 const brandLogos = [
   'oracle', 'tumi', 'celine', 'sohohouse', 'equinox', 'polymarket', 'goldmansachs',
-  'disney', 'lvmh', 'gucci', 'jpmorgan', 'nbcuniversal',
+  'disney', 'lvmh', 'gucci', 'zegna', 'jpmorgan', 'nbcuniversal',
   'mlb', 'fanatics', 'citi', 'google'
 ];
 
