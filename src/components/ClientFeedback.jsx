@@ -15,6 +15,11 @@ const testimonials = [
     title: 'School of American Ballet',
   },
   {
+    quote: 'He created the perfect vibe and kept the energy high all night. The music selection was spot on, mixing classic hits with current favorites and reading the room perfectly.',
+    name: 'Noemie',
+    title: 'Kering',
+  },
+  {
     quote: 'We had such a great experience! Brian was fantastic from start to finish and really understood the energy we wanted for our event.',
     name: 'Caitlin',
     title: 'Phillip Jeffries',
