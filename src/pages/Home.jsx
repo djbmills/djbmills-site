@@ -11,6 +11,7 @@ import SEOHeading from '../components/SEOHeading';
 import Hero from '../components/Hero';
 import PastClients from '../components/PastClients';
 import BookNowCTA from '../components/BookNowCTA';
+import EventPaths from '../components/EventPaths';
 import Approach from '../components/Approach';
 import About from '../components/About';
 import Mixtapes from '../components/Mixtapes';
@@ -211,6 +212,8 @@ export default function Home() {
       <PastClients />
 
       <BookNowCTA placement="home_marquee" variant="lift" />
+
+      <EventPaths />
 
       {/* ── SECTION 02 ── */}
       <Approach />
