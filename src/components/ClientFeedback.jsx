@@ -30,6 +30,11 @@ const testimonials = [
     title: 'Columbia Business School',
   },
   {
+    quote: 'The music felt perfect to me all night. Hope to have you on another again soon!',
+    name: 'Gabrielle',
+    title: 'Event Producer',
+  },
+  {
     quote: 'The attention to detail was obvious and many people commented on how perfect it all was. If we didn\'t turn on the lights and stop the music, people would still be dancing.',
     name: 'Jeffrey',
     title: 'NY Phil Afterparty at Rainbow Room',
