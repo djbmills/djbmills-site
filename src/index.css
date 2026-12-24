@@ -223,3 +223,37 @@
     scroll-behavior: smooth;
   }
 }
+
+/* DEC 23 PILOT 2: Jost Light headlines on the home page only, at
+   Brian's direction after the Archivo pilot was reverted for weight.
+   Backup of the pre pilot files sits in
+   workspace/site_changes/dec23/backup. Remove this block and the
+   home-jost-pilot class in Home.jsx to revert. */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://cdn.jsdelivr.net/fontsource/fonts/jost@latest/latin-300-normal.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('https://cdn.jsdelivr.net/fontsource/fonts/jost@latest/latin-400-normal.woff2') format('woff2');
+}
+
+.home-jost-pilot {
+  --font-heading: 'Jost', sans-serif;
+}
+
+.home-jost-pilot .font-heading {
+  font-weight: 300;
+  letter-spacing: 0.01em;
+}
+
+.home-jost-pilot .font-heading.italic {
+  font-style: normal;
+}
