@@ -196,7 +196,7 @@ function DeferredInquiryFooter(props) {
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-background home-archivo-pilot">
+    <main className="min-h-screen bg-background">
       <SEOHeading
         title="B.MILLS | NYC Event DJ & Music Direction"
         description="B.MILLS provides live event DJ sets and music direction for luxury brand events, corporate gatherings, product launches, cultural moments, private rooms, and afterparties in New York and beyond."

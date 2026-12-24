@@ -223,28 +223,3 @@
     scroll-behavior: smooth;
   }
 }
-
-/* DEC 23 PILOT: Archivo Semibold headlines on the home page only, at
-   Brian's direction. Backup of the pre pilot files sits in
-   workspace/site_changes/dec23/backup. Remove this block and the
-   home-archivo-pilot class in Home.jsx to revert. */
-@font-face {
-  font-family: 'Archivo';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url('https://cdn.jsdelivr.net/fontsource/fonts/archivo@latest/latin-600-normal.woff2') format('woff2');
-}
-
-.home-archivo-pilot {
-  --font-heading: 'Archivo', sans-serif;
-}
-
-.home-archivo-pilot .font-heading {
-  font-weight: 600;
-  letter-spacing: -0.015em;
-}
-
-.home-archivo-pilot .font-heading.italic {
-  font-style: normal;
-}
