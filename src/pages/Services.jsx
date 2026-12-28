@@ -3,6 +3,7 @@ import PageHero from '../components/PageHero';
 import SEOHeading from '../components/SEOHeading';
 import InquiryFooter from '../components/InquiryFooter';
 import BookNowCTA from '../components/BookNowCTA';
+import EventPaths from '../components/EventPaths';
 
 const brandLogos = [
   'oracle', 'tumi', 'celine', 'sohohouse', 'equinox', 'polymarket', 'goldmansachs',
@@ -192,6 +193,8 @@ export default function Services() {
       </section>
 
       <BookNowCTA placement="services_marquee" variant="dark" />
+
+      <EventPaths placementPrefix="services" />
 
       {/* Services List */}
       <section className="w-full py-20 md:py-28 px-6 md:px-12 bg-background">

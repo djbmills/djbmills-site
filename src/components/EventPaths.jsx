@@ -10,18 +10,18 @@ const paths = [
     body: 'Galas, end of year parties, and company celebrations in rooms like Rainbow Room, Gotham Hall, and Boom Boom Room.',
     linkText: 'Corporate Event Music in NYC',
     to: '/corporate-events',
-    placement: 'home_corporate_door',
+    door: 'corporate_door',
   },
   {
     eyebrow: 'Brand Activations',
     body: 'Launches, in store sets, and client evenings for brands including Zegna, Kering, and Google.',
     linkText: 'Brand Activations',
     to: '/brand-activations',
-    placement: 'home_brand_door',
+    door: 'brand_door',
   },
 ];
 
-export default function EventPaths() {
+export default function EventPaths({ placementPrefix = 'home' }) {
   const handleClick = (placement) => {
     try {
       if (typeof window !== 'undefined' && typeof window.gtag === 'function') {
@@ -59,7 +59,7 @@ export default function EventPaths() {
 
               <Link
                 to={path.to}
-                onClick={() => handleClick(path.placement)}
+                onClick={() => handleClick(`${placementPrefix}_${path.door}`)}
                 className="font-body text-xs md:text-sm tracking-[0.25em] uppercase text-foreground border-b border-foreground/40 pb-1 hover:border-foreground transition-colors duration-300"
               >
                 {path.linkText}
