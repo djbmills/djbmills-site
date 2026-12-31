@@ -19,8 +19,8 @@ export default function BookNowCTA({ placement = 'post_marquee', variant = 'defa
 
   const linkClass =
     variant === 'dark'
-      ? 'font-body text-xs md:text-sm tracking-[0.35em] uppercase text-background border border-background/40 px-12 py-4 hover:bg-background hover:text-foreground transition-colors duration-300'
-      : 'font-body text-xs md:text-sm tracking-[0.35em] uppercase text-foreground border border-foreground/40 px-12 py-4 hover:bg-foreground hover:text-background transition-colors duration-300';
+      ? 'font-body text-xs md:text-sm tracking-[0.35em] uppercase text-background border border-background/40 pl-[calc(3rem+0.35em)] pr-12 py-4 hover:bg-background hover:text-foreground transition-colors duration-300'
+      : 'font-body text-xs md:text-sm tracking-[0.35em] uppercase text-foreground border border-foreground/40 pl-[calc(3rem+0.35em)] pr-12 py-4 hover:bg-foreground hover:text-background transition-colors duration-300';
 
   return (
     <section className={sectionClasses[variant] || sectionClasses.default}>
