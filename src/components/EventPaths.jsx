@@ -44,7 +44,7 @@ export default function EventPaths({ placementPrefix = 'home' }) {
               whileHover={{ y: -4 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8, delay: i * 0.12 }}
-              className="rounded-md border border-border bg-[#fffdf9] shadow-[0_18px_40px_-20px_rgba(90,75,55,0.28)] transition-shadow duration-500 hover:shadow-[0_26px_50px_-20px_rgba(90,75,55,0.35)]"
+              className="rounded-md border border-border bg-card transition-shadow duration-500 hover:shadow-[0_22px_44px_-20px_rgba(90,75,55,0.32)]"
             >
               <Link
                 to={path.to}
