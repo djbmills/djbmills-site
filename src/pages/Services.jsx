@@ -194,7 +194,9 @@ export default function Services() {
 
       <BookNowCTA placement="services_marquee" variant="dark" />
 
-      <EventPaths placementPrefix="services" />
+      <div className="pt-12 md:pt-16">
+        <EventPaths placementPrefix="services" />
+      </div>
 
       {/* Services List */}
       <section className="w-full py-20 md:py-28 px-6 md:px-12 bg-background">
