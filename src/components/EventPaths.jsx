@@ -7,14 +7,14 @@ import { Link } from 'react-router-dom';
 const paths = [
   {
     eyebrow: 'Corporate Events',
-    body: 'Galas, end of year parties, and company celebrations in rooms like Rainbow Room, Gotham Hall, and Boom Boom Room.',
+    body: 'Networking receptions, galas, end of the year parties, and company celebrations in rooms like Rainbow Room, Gotham Hall, and Boom Boom Room.',
     linkText: 'Corporate Event Music in NYC',
     to: '/corporate-events',
     door: 'corporate_door',
   },
   {
     eyebrow: 'Brand Activations',
-    body: 'Launches, in store sets, and client evenings for brands including Zegna, Kering, and Google.',
+    body: 'Launches, in-store sets, and client evenings for brands including Zegna, Kering, and Google.',
     linkText: 'Brand Activations',
     to: '/brand-activations',
     door: 'brand_door',
